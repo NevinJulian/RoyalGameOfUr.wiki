@@ -18,5 +18,7 @@
 * Terminal öffnen (Terminal > New Terminal)
 * Den Befehl npm install ausführen
 
+Für die Codeformatierung wird der standard Codeformater von Visual Studio Code verwendet.
+
 ## Applikation lokal starten
 * Befehl ng serve im entsprechenden VSCode-Terminal ausführen
